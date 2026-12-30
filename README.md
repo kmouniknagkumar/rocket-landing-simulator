@@ -32,6 +32,9 @@ Throttle controls descent; engine gimbal controls tilt to steer to the pad.
 | 50 m | 0.1 m | 0.9 m/s |
 | 100 m | 0.7 m | 2.8 m/s (still too fast) |
 
+## Animation (`animate.py`)
+![Landing animation](landing.gif)
+
 ## Results
 ![Fuel burn and drag](landing_fuel_drag.png)
 ![PID vs open loop](landing_pid.png)
@@ -43,6 +46,7 @@ Throttle controls descent; engine gimbal controls tilt to steer to the pad.
     python landing_fuel_drag.py
     python landing_pid.py
     python landing_2d.py
+    python animate.py
 
 ## Limitations
 Constant air density, perfect sensors, instant throttle from 0 to 100%.
